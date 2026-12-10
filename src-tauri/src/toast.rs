@@ -40,6 +40,7 @@ pub fn create(app: &AppHandle) -> tauri::Result<()> {
         .inner_size(W, H)
         .decorations(false)
         .transparent(true)
+        .background_color(tauri::window::Color(0, 0, 0, 0))
         .shadow(false)
         .resizable(false)
         .always_on_top(true)
